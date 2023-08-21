@@ -17,4 +17,5 @@
 
 ## 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
    Relacionados à não entrega: pessoas que necessitariam de um atendimento rápido onde o sistema ajudaria, não teriam como marcar seu atendimento.
+
    Relacionado à falha no desenvolvimento: Caso houvesse algum problema poderia ser, por exemplo, não marcar o horário corretamente no sistema ou marcar mais de um paciente no mesmo horário e assim causar uma confusão.
