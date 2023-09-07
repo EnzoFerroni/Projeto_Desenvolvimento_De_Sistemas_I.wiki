@@ -1,4 +1,4 @@
-# TG02 – Especificação do Caso de Uso
+# Especificação do Caso de Uso
 
 ### Especificação de caso de uso
 | Identificador | UC01 |
