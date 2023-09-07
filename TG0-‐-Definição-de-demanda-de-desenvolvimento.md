@@ -1,4 +1,4 @@
-# TG0 - Definição de demanda de desenvolvimento
+# Definição de demanda de desenvolvimento
 
 ### 1. O problema ou oportunidade percebida;
    A demora e complexidade de marcar consultas médicas e o atendimento de pacientes.
