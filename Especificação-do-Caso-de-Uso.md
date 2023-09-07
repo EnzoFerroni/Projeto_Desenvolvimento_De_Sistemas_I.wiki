@@ -2,7 +2,7 @@
 
 |Especificação de caso de uso|
 |-------------------------|
-|Identificador| | UC01        |
+|Identificador|UC01
 
 
 
