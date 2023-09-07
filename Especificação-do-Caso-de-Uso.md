@@ -1,6 +1,6 @@
 ### TG02 – Especificação do Caso de Uso
-||
-|-|
+|||
+|-|-|
 |Identificador|UC01|
 
 
