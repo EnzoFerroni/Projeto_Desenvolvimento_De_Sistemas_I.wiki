@@ -11,7 +11,6 @@
 
 **Atendente**: Os atendentes podem ajudar a facilitar o processo de agendamento, possivelmente verificando a disponibilidade do médico, ajudando os pacientes a encontrar um horário adequado ou lidando com quaisquer problemas ou perguntas que possam surgir.
 
-As relações entre as classes (indicadas pelas linhas e números) mostram como as diferentes partes do sistema interagem entre si. Por exemplo, um usuário pode ter várias consultas (indicado por “1…*”), cada consulta é com um único médico (indicado por “1”) e assim por diante.
+As relações entre as classes (indicadas pelas linhas e números) mostram como as diferentes partes do sistema interagem entre si. Por exemplo, um usuário pode ter várias consultas (indicado por “1…*”) e assim por diante.
 
-![image](https://github.com/EnzoFerroni/Projeto_Desenvolvimento_De_Sistemas_I/assets/125482399/7d963b51-b1a6-4b4b-8d83-e351c0d8b0bb)
-
+![image](https://github.com/EnzoFerroni/Projeto_Desenvolvimento_De_Sistemas_I/assets/125482399/06c98f7c-3300-4f89-96a6-b370b4b7cab7)
